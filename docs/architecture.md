@@ -311,7 +311,7 @@ A game may use as much memory, as many cores and as many frames as it wants. `Pr
 
 ### Packages
 
-There is no database of packages: `Pm.java` reads manifests straight from the APKs, with the framework's own `PackageParser`. An app that consists of several APKs is a folder `/data/app/<package>` with `base.apk` and `split_*.apk`. `Bundles.java` unpacks archives (.xapk, .apks, .apkm, .zip), chooses the parts that are needed, and puts OBB files into `Android/obb/<package>`.
+There is no database of packages: `Pm.java` reads manifests straight from the APKs, with the framework's own `PackageParser`. An app that consists of several APKs is a folder `/data/app/<package>` with `base.apk` and `split_*.apk`. `Bundles.java` unpacks archives (.xapk, .apks, .apkm, .apk+, .zip), chooses the parts that are needed, and puts OBB files into `Android/obb/<package>`.
 
 `Installer.java` serves `PackageInstaller` sessions. What an app hands in is checked (complete, signature, processor, version), then `Install.java` asks the user. An app hears the truth about who has installed it.
 

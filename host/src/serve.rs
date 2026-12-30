@@ -123,7 +123,7 @@ impl Gift {
         let n: String = name.chars().map(|c| if c < ' ' || "/\\:*?\"<>|".contains(c) { '_' } else { c }).collect();
         let n = n.trim().trim_start_matches('.').to_string();
         if n.is_empty() { return None; }
-        let dir = format!("{data}/{}", if [".apk", ".xapk", ".apks", ".apkm"].iter().any(|x| n.to_lowercase().ends_with(x)) { "data/app" } else { "storage/emulated/0/Download" });
+        let dir = format!("{data}/{}", if [".apk", ".xapk", ".apks", ".apkm", ".apk+"].iter().any(|x| n.to_lowercase().ends_with(x)) { "data/app" } else { "storage/emulated/0/Download" });
         let _ = std::fs::create_dir_all(&dir);
         let part = format!("{dir}/.{n}.part");
         Some(Gift { f: std::fs::File::create(&part).ok()?, part, dir, name: n, left: size })

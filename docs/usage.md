@@ -32,7 +32,7 @@ Windows Defender, and sometimes other scanners, may report the ZIP as `Trojan:Sc
 
 A heuristic like this can be wrong, so it is worth checking rather than trusting either way. The source is public: you can read it, or [build the program yourself](building.md) from sources you control. You can also upload the download to a service such as [VirusTotal](https://www.virustotal.com) and see what the range of engines reports. Up to 0.11.1 the ZIP also had our own test app in it, which asks for nearly every permission; some scanners took it for malware. It is a download of its own now, for the self-check. Code-signing the Windows build would stop this, but it costs money and is not planned for now.
 
-Drag an `.apk`, `.xapk`, `.apks`, `.apkm` or a `.zip` with APKs into the window to install it. Other files go to the Download folder of the device. A button below the screen allows or blocks the network for apps.
+Drag an `.apk`, `.xapk`, `.apks`, `.apkm`, `.apk+` or a `.zip` with APKs into the window to install it. Other files go to the Download folder of the device. A button below the screen allows or blocks the network for apps.
 
 Everything lies in the folder of the program. `image` is Android, `storage` has the apps, their data and the log `tinydroid.log`. If that folder cannot be written to, the data goes to `%LOCALAPPDATA%\Tinydroid`. To update, put the new program into the old folder and start it. To uninstall, delete the folder.
 

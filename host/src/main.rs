@@ -194,7 +194,7 @@ const FIRST: &str = "  (nothing)        a window with the home screen; --offline
 const FIRST: &str = "  (nothing)        a window with the home screen, on the display that DISPLAY names; --offline: without network\n";
 const HELP: &str = "  --serve PORT     show the screen at http://localhost:PORT
   --app FILE       install an APK for this run (repeatable); APKs in storage/data/app stay.
-                   An archive (.xapk .apks .apkm .zip) is installed for good, a folder with base.apk and its parts is used where it is
+                   An archive (.xapk .apks .apkm .apk+ .zip) is installed for good, a folder with base.apk and its parts is used where it is
   --net            let apps use the network of this computer
   --proxy URL      reach it through an HTTP proxy
   --no-stats       send no statistics in this run (docs/privacy.md); --no-telemetry is the same
